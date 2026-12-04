@@ -1,7 +1,7 @@
 # Respuestas · UD3 Servidores de aplicaciones
-Nombre y apellidos: [Tu Nombre y Apellidos]
+Nombre y apellidos: Antonio Chacón Durán
 Grupo: 2º DAW
-Repositorio: [URL de tu repositorio en GitHub]
+Repositorio: https://github.com/antoniochaconc/ud3-despliegue-aria
 
 1. ¿Qué diferencia hay entre un servidor web y uno de aplicaciones?
    Pon un ejemplo de contenido estático y otro dinámico de tu práctica.
